@@ -1,7 +1,7 @@
 # FSD Workshop-I Experiments
 
-**Name:** Kharanshu Gupta 
-**Roll Number:** 2500320310065  
+**Name:** Shriram saini
+**Roll Number:** 2500320310118 
 **Branch:** ECE-B 
 
 ## Experiment Index
